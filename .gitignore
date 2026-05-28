@@ -1,0 +1,17 @@
+# Compiled binaries
+bin/
+
+# Go test cache
+*.test
+*.out
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+
+# WSL / runtime artifacts
+/tmp/
+*.log
